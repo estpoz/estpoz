@@ -1,8 +1,8 @@
 <div align="center">
 <img src="https://www.gitskins.com/readme-assets/resume-wave.svg" width="100%" alt="" />
 <h1>Heidy Mudita Sutedjo</h1>
-<p><b>iOS Developer @ Apple Developer Academy · Applied AI · NLP Researcher</b></p>
-<p><a href="https://github.com/DenverCoder1/readme-typing-svg"><img src="https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=720&lines=iOS%20Developer%20%40%20Apple%20Developer%20Academy;On-device%20AI%20%C2%B7%20Swift%20%C2%B7%20SwiftUI;NLP%20researcher%20%C2%B7%203%20published%20papers" alt="" /></a></p>
+<p><b>iOS Developer · Apple Developer Academy Alum · Applied AI · NLP Researcher</b></p>
+<p><a href="https://github.com/DenverCoder1/readme-typing-svg"><img src="https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=720&lines=iOS%20Developer%20%C2%B7%20Apple%20Developer%20Academy%20alum;On-device%20AI%20%C2%B7%20Swift%20%C2%B7%20SwiftUI;NLP%20researcher%20%C2%B7%203%20published%20papers" alt="" /></a></p>
 <p><img src="https://img.shields.io/badge/Location-Surabaya%2C_Indonesia_%C2%B7_Open_to_relocate-4c1d95?style=flat&amp;labelColor=1e1b4b&amp;logo=googlemaps&amp;logoColor=white" alt="Location: Surabaya, Indonesia · Open to relocate" /></p>
 <p><a href="https://heidy-portfolio.vercel.app"><img src="https://img.shields.io/badge/Portfolio-Live-7c3aed?style=for-the-badge&amp;labelColor=1e1b4b&amp;logo=googlechrome&amp;logoColor=white" alt="Portfolio: Live" /></a>
 <a href="https://heidy-portfolio.vercel.app/Heidy-Mudita-Sutedjo-CV.pdf"><img src="https://img.shields.io/badge/CV-PDF-7c3aed?style=for-the-badge&amp;labelColor=1e1b4b" alt="CV: PDF" /></a>
@@ -15,7 +15,7 @@
 
 ## About
 
-I build on-device AI and accessible apps in Swift at the Apple Developer Academy, and research NLP for Indonesian. I've shipped 5 apps to TestFlight, with one now live on the App Store, and published three papers, two as first author.
+I build on-device AI and accessible apps in Swift and research NLP for Indonesian. At the Apple Developer Academy (Mar – Dec 2026), I shipped 5 apps to TestFlight, with one now live on the App Store. I've also published three papers, two as first author.
 
 <table>
 <tbody>
