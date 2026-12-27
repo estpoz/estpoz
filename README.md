@@ -1,37 +1,78 @@
-### Hi, I'm Heidy 👋
+<div align="center">
+<img src="https://www.gitskins.com/readme-assets/resume-wave.svg" width="100%" alt="" />
+<h1>Heidy Mudita Sutedjo</h1>
+<p><b>iOS Developer @ Apple Developer Academy · Swift/SwiftUI · NLP researcher</b></p>
+<p><a href="https://github.com/DenverCoder1/readme-typing-svg"><img src="https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=720&lines=iOS%20Developer%20%40%20Apple%20Developer%20Academy%20%C2%B7%20Swift%2FSwif" alt="" /></a></p>
+<p><img src="https://img.shields.io/badge/Location-Surabaya%2C_Indonesia-4c1d95?style=flat&amp;labelColor=1e1b4b&amp;logo=googlemaps&amp;logoColor=white" alt="Location: Surabaya, Indonesia" /></p>
+<p><a href="https://heidy-portfolio.vercel.app"><img src="https://img.shields.io/badge/Portfolio-Live-7c3aed?style=for-the-badge&amp;labelColor=1e1b4b&amp;logo=googlechrome&amp;logoColor=white" alt="Portfolio: Live" /></a>
+<a href="https://github.com/estpoz"><img src="https://img.shields.io/badge/GitHub-Follow-24292f?style=for-the-badge&amp;labelColor=1e1b4b&amp;logo=github&amp;logoColor=white" alt="GitHub: Follow" /></a></p>
+<p><img src="https://komarev.com/ghpvc/?username=estpoz&label=Profile%20views&color=7c3aed&style=flat" alt="Profile views" />
+<img src="https://img.shields.io/github/followers/estpoz?label=Followers&style=flat&color=7c3aed&labelColor=1e1b4b&logo=github" alt="GitHub followers" />
+<img src="https://img.shields.io/github/stars/estpoz?affiliations=OWNER&label=Stars&style=flat&color=7c3aed&labelColor=1e1b4b&logo=github" alt="GitHub stars" /></p>
+</div>
 
-iOS developer at the **Apple Developer Academy @ UC** (Cohort 2026) and Information Systems for Business student at Ciputra University, specialising in Data Science. I build Swift and SwiftUI apps, and I research Indonesian NLP.
+## About
 
-- 📱 Shipped **5 Swift and SwiftUI apps** to TestFlight across 5 team projects, with **185 commits and 37 merged PRs**
-- 📄 **First-author NLP researcher**. I published an open Indonesian sentiment dataset and presented at an IEEE conference.
-- 🧭 Led a 5-person team as project manager for **OwlLala**
-- 🔭 Open to full-time iOS and software roles, and to graduate study
+<table>
+<tbody>
+<tr><td align="left"><b>Based in</b></td><td align="left">Surabaya, Indonesia</td></tr>
+<tr><td align="left"><b>Core stack</b></td><td align="left">Swift · Metal</td></tr>
+<tr><td align="left"><b>On GitHub</b></td><td align="left">4 repositories · 0 stars · 371 contributions this year</td></tr>
+</tbody>
+</table>
 
----
+## Featured projects
 
-#### Featured work
+### <a href="https://github.com/estpoz/hirelogue">hirelogue</a>
 
-| Project | What it is | Built with |
-|---|---|---|
-| [**Hirelogue**](https://github.com/estpoz/hirelogue) | Voice interview coach that runs fully on-device. Paste a job post, practise a spoken interview that adapts to your answers, and get structured feedback. Solo project. | SwiftUI · Foundation Models · SpeechAnalyzer · AVFoundation |
-| [**OwlLala**](https://github.com/estpoz/owllala) | Story-based iPad learning app for children aged 5–12 with colour vision deficiency. It teaches through shape, pattern, contrast and context instead of colour. I was project lead. | SwiftUI · Dynamic Type · AVFoundation · Xcode Cloud |
-| [**Indonesian ASTE dataset**](https://github.com/estpoz/indonesian-mixed-domain-aste) | 7,496 Indonesian reviews and 22,431 annotated aspect–opinion–sentiment triplets across e-commerce, apps and tourism. Released with my JAIC paper. | Python · NLP · [Mendeley Data](https://doi.org/10.17632/95tyfj2k6v.1) |
-| [**InSync**](https://insync-playasone.vercel.app/) | iPad app that keeps a live band's setlist in sync with DAW playback. I architected MIDISync, a 7-component CoreMIDI Swift package. *(Private repo, team of 5)* | Swift · CoreMIDI · SwiftUI |
-| [**Frog Frenzy**](https://github.com/Aaronasa/Challenge02-FrogFrenzy) | SpriteKit arcade game played with your voice and by tilting the device. I built the game flows, a centralised audio service and haptics. | SpriteKit · AVFoundation |
-| [**HamFocus**](https://github.com/Shafnaa/HamFocus) | Focus timer that blocks distracting apps through two Screen Time extensions. | SwiftUI · Screen Time API |
+On-device AI voice interview coach for iPhone, built with SwiftUI, Foundation Models and SpeechAnalyzer
 
-#### Research
+<table>
+<tbody>
+<tr><td align="left"><b>Stack</b></td><td align="left">Swift</td></tr>
+<tr><td align="left"><b>Stars</b></td><td align="left">0</td></tr>
+<tr><td align="left"><b>Repository</b></td><td align="left"><a href="https://github.com/estpoz/hirelogue">hirelogue</a></td></tr>
+</tbody>
+</table>
 
-- **Cross-Domain Evaluation of Indonesian Aspect Sentiment Triplet Extraction Model Robustness**. JAIC (SINTA 3), 2026, first author.
-- **Predictive Modelling and Risk Stratification of Heart Attacks with Random Forest and Logistic Regression Using CRISP-DM**. ZONAsi, 2026, first author. [DOI](https://doi.org/10.31849/9g59ms76)
-- **Multi-Task Transformer-Based Aspect Sentiment Analysis for Indonesian Energy and Mining Discourse**. ICCRAIDS 2026 (IEEE), co-author and presenter. [DOI](https://doi.org/10.1109/ICCRAIDS67816.2026.11519740)
+### <a href="https://github.com/estpoz/indonesian-mixed-domain-aste">indonesian-mixed-domain-aste</a>
 
-#### Toolbox
+Indonesian mixed-domain dataset for Aspect Sentiment Triplet Extraction, containing 7,496 reviews and 22,431 annotated triplets across three domains
 
-- **iOS:** Swift, SwiftUI, UIKit, Combine, SpriteKit, CoreMIDI, Foundation Models, Speech, AVFoundation, Screen Time API, Firebase
-- **Architecture & delivery:** MVVM, Swift Package Manager, Xcode Cloud, TestFlight, Git, GitHub Projects
-- **AI & data:** Python, machine learning, LLMs, NLP, data mining, SQL, Java
+<table>
+<tbody>
+<tr><td align="left"><b>Stars</b></td><td align="left">0</td></tr>
+<tr><td align="left"><b>Live</b></td><td align="left"><a href="https://doi.org/10.17632/95tyfj2k6v.1">doi.org/10.17632/95tyfj2k6v.1</a></td></tr>
+<tr><td align="left"><b>Repository</b></td><td align="left"><a href="https://github.com/estpoz/indonesian-mixed-domain-aste">indonesian-mixed-domain-aste</a></td></tr>
+</tbody>
+</table>
 
-#### Find me
+## Skills
 
-[Website](https://heidy-portfolio.vercel.app) · [LinkedIn](https://www.linkedin.com/in/heidymudita) · heidymuditas@gmail.com
+### Languages
+
+<p><img src="https://skillicons.dev/icons?i=swift&theme=dark&perline=12" alt="Swift" /></p>
+
+### Also
+
+<kbd>Metal</kbd>
+
+## GitHub activity
+
+<table>
+<thead><tr><th align="right">Contributions (last year)</th><th align="right">Current streak</th><th align="right">Longest streak</th><th align="right">Stars</th><th align="right">Repositories</th></tr></thead>
+<tbody>
+<tr><td align="right">371</td><td align="right">0 days</td><td align="right">9 days</td><td align="right">0</td><td align="right">4</td></tr>
+</tbody>
+</table>
+
+<sub>Top languages</sub><br />
+<b>Swift</b> 100%
+
+## Contact
+
+<a href="https://github.com/estpoz">GitHub</a> &nbsp;·&nbsp; <a href="https://heidy-portfolio.vercel.app">Website</a>
+
+<img src="https://www.gitskins.com/readme-assets/resume-wave-footer.svg" width="100%" alt="" />
+
+<sub>Résumé README · made with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=estpoz">GitSkins</a></sub>
